@@ -1,7 +1,7 @@
 using Microsoft.AspNetCore.Mvc;
-using FinalTodoApp.Models;
+using mvctodoapp.Models;
 
-namespace FinalTodoApp.Controllers
+namespace mvctodoapp.Controllers
 {
     public class HomeController : Controller
     {
@@ -33,6 +33,17 @@ namespace FinalTodoApp.Controllers
             var task = tasks.FirstOrDefault(t => t.Id == id);
             if (task != null)
                 task.IsComplete = true;
+            return RedirectToAction("Index");
+        }
+
+        [HttpPost]
+        public IActionResult EditTask(int id, string newTitle)
+        {
+            var task = tasks.FirstOrDefault(t => t.Id == id);
+            if (task != null && !string.IsNullOrWhiteSpace(newTitle))
+            {
+                task.Title = newTitle;
+            }
             return RedirectToAction("Index");
         }
     }

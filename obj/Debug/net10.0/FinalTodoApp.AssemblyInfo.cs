@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("FinalTodoApp")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+0c89de4559cc418cdde53bfb716e1330311d0b45")]
 [assembly: System.Reflection.AssemblyProductAttribute("FinalTodoApp")]
 [assembly: System.Reflection.AssemblyTitleAttribute("FinalTodoApp")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

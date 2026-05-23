@@ -1,4 +1,4 @@
-namespace FinalTodoApp.Models
+namespace mvctodoapp.Models
 {
     public class TaskItem
     {
